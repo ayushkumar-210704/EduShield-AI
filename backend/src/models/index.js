@@ -1,0 +1,8 @@
+require('./Department')
+require('./Student')
+require('./Counselor')
+require('./Admin')
+require('./RiskAssessment')
+require('./CounselingSession')
+require('./Notification')
+require('./Report')
